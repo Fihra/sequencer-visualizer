@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Sequencer Visualizer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/p5.min.js"></script>
+    <script src="js/addons/p5.sound.min.js"></script>
+</head>
+<body>
+    <main><h1>Sequencer Visualizer</h1></main>
+    <div>
+        
+        <div class="container">
+            <div class="button-container">
+                <button id="start" type="button">Load Patch</button>
+                <div id="loading"> Loading ... </div>
+                <button id="startpatch" type="button">start patch</button>
+            </div>
+            <div class="slider-container">
+                <input id="volumeSlider" type="range" name="volume" min="0" max="1" step="0.01" value="0.5">
+            </div>
+        </div>
+        <div class="grid-container">
+            <input class="grid-item" type="checkbox" id="chord0" name="chordbox" checked autocomplete="off" />
+            <input class="grid-item" type="checkbox" id="chord1" name="chordbox" checked autocomplete="off"/>
+            <input class="grid-item" type="checkbox" id="chord2" name="chordbox" autocomplete="off"/>
+            <input class="grid-item" type="checkbox" id="chord3" name="chordbox" checked autocomplete="off"/>
+            <input class="grid-item" type="checkbox" id="chord4" name="chordbox" autocomplete="off" />
+            <input class="grid-item" type="checkbox" id="chord5" name="chordbox" checked autocomplete="off" />
+            <input class="grid-item" type="checkbox" id="chord6" name="chordbox" checked autocomplete="off"/>
+            <input class="grid-item" type="checkbox" id="chord7" name="chordbox" autocomplete="off" />
+        </div>
+        </div>
+    <script src="/patches/webpd-runtime.js"></script>
+    <script src="webpd-helper.js"></script>
+    <script src="sketch.js"></script>
+</body>
+</html>
